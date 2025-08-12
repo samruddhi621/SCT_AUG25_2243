@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Landing Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+   <!-- Navigation -->
+<nav id="navbar">
+  <div class="logo">MySite</div>
+
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+  <ul id="nav-links">
+    <ul id="nav-links">
+  <li><a href="#">Home</a></li>
+  <li><a href="#">About</a></li>
+
+  <!-- Contact Dropdown -->
+  <!-- Services Dropdown -->
+<li class="dropdown">
+  <a href="#" onclick="toggleDropdown('servicesDropdown')">Services ▾</a>
+  <ul class="dropdown-menu" id="servicesDropdown">
+    <li><a href="#">Web Design</a></li>
+    <li><a href="#">Web Development</a></li>
+    <li><a href="#">SEO Optimization</a></li>
+    <li><a href="#">Digital Marketing</a></li>
+    <li><a href="#">App Development</a></li>
+  </ul>
+</li>
+
+<!-- Contact Dropdown -->
+<li class="dropdown">
+  <a href="#" onclick="toggleDropdown('contactDropdown')">Contact ▾</a>
+  <ul class="dropdown-menu" id="contactDropdown">
+    <li><a href="#">Email Us</a></li>
+    <li><a href="#">Call Us</a></li>
+    <li><a href="#">Office Location</a></li>
+    <li><a href="#">Book Appointment</a></li>
+  </ul>
+</li>
+    <!-- Search Icon -->
+    <li><a href="#"><span>🔍</span></a></li>
+
+    <!-- Login Button -->
+    <li><a href="#" class="login-btn" onclick="openModal()">Login</a></li>
+
+  </ul>
+</nav>
+<!-- Login Modal -->
+<div id="loginModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <h2>Login</h2>
+    <form>
+      <label for="username">Username:</label>
+      <input type="text" id="username" placeholder="Enter username" required>
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" placeholder="Enter password" required>
+
+      <button type="submit">Login</button>
+    </form>
+  </div>
+</div>
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Welcome to My Responsive Page</h1>
+    <p>This is a sample landing page with a sticky, interactive navigation menu.</p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
